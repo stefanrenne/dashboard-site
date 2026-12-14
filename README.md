@@ -1,3 +1,6 @@
+<a href="https://github.com/sponsors/stefanrenne"><img src="https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
+<a href="https://paypal.me/srenne1"><img src="https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white" alt="Donate with PayPal"></a>
+
 # dashboard-site
 
 Builds and publishes [getdashboard.dev](https://getdashboard.dev/), the documentation of
